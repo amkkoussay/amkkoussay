@@ -151,8 +151,8 @@ I compete on **[Zindi](https://zindi.world/users/koussayy)** as **koussayy** —
 ## 📊 The numbers, live
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=amkkoussay&amp;show_icons=true&amp;theme=algolia&amp;hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amkkoussay&amp;layout=compact&amp;theme=algolia&amp;hide_border=true" alt="Top languages" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=amkkoussay&amp;theme=algolia" alt="GitHub stats" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=amkkoussay&amp;theme=algolia" alt="Top languages" />
 </p>
 
 <p align="center">
