@@ -45,6 +45,31 @@ I'm a Tunisian high-school student (Sciences de l'Informatique, bac 2028) buildi
 
 ## 🚀 Featured projects
 
+### ⭐ Top 3 — the flagship builds
+
+<table align="center">
+<tr>
+<td align="center" width="33%">
+  <a href="https://github.com/amkkoussay/Mersad"><img src="https://raw.githubusercontent.com/amkkoussay/Mersad/main/assets/icon.svg" width="60" alt="MIRSAD icon" /></a>
+  <br /><b><a href="https://github.com/amkkoussay/Mersad">MIRSAD · مِرصاد</a></b>
+  <br /><sub>One shared memory for every AI assistant — facts, decisions with their reasons, and conflicts, served over MCP.</sub>
+  <br /><br /><a href="https://github.com/amkkoussay/Mersad"><img src="https://raw.githubusercontent.com/amkkoussay/Mersad/main/assets/demo.gif" width="100%" alt="MIRSAD demo — live MCP tool calls on fictional demo data" /></a>
+</td>
+<td align="center" width="33%">
+  <a href="https://github.com/amkkoussay/rain2risk"><img src="https://raw.githubusercontent.com/amkkoussay/rain2risk/main/frontend/assets/logo-mark.png" width="60" alt="Rain2Risk icon" /></a>
+  <br /><b><a href="https://github.com/amkkoussay/rain2risk">Rain2Risk</a></b>
+  <br /><sub>Transparent rainfall-risk screening for any point on Earth — a score that prints its own data limits. <a href="https://rain2risk.vercel.app/">Live demo</a>.</sub>
+  <br /><br /><a href="https://github.com/amkkoussay/rain2risk"><img src="https://raw.githubusercontent.com/amkkoussay/rain2risk/main/docs/demo.gif" width="100%" alt="Rain2Risk demo — a live screening recorded on the production site" /></a>
+</td>
+<td align="center" width="33%">
+  <a href="https://github.com/amkkoussay/cropguide-ai"><img src="https://raw.githubusercontent.com/amkkoussay/cropguide-ai/master/client/public/assets/cropguide-mark.svg" width="60" alt="CropGuide icon" /></a>
+  <br /><b><a href="https://github.com/amkkoussay/cropguide-ai">CropGuide AI</a></b>
+  <br /><sub>A plant-health field guide in Arabic, French and English — designed to say “I don't know” when the evidence is not enough.</sub>
+  <br /><br /><a href="https://github.com/amkkoussay/cropguide-ai"><img src="https://raw.githubusercontent.com/amkkoussay/cropguide-ai/master/client/public/assets/demo.gif" width="100%" alt="CropGuide demo — the app running, including the Arabic interface" /></a>
+</td>
+</tr>
+</table>
+
 <p align="center">
   <a href="https://github.com/amkkoussay/Mersad"><img src="https://github-readme-stats.vercel.app/api/pin/?username=amkkoussay&amp;repo=Mersad&amp;theme=algolia&amp;hide_border=true" alt="MIRSAD repository card" /></a>
 </p>
