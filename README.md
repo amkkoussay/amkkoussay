@@ -74,7 +74,7 @@ I'm a Tunisian high-school student (Sciences de l'Informatique, bac 2028) buildi
 - 🌧️ **[Rain2Risk](https://github.com/amkkoussay/rain2risk)** — transparent relative flood-risk screening with documented data limits and tests. **Live:** [rain2risk.vercel.app](https://rain2risk.vercel.app)
 - 🌾 **[CropGuide AI](https://github.com/amkkoussay/cropguide-ai)** — agricultural decision support with explicit uncertainty, data audits, and tests.
 
-> *Honest limits, printed on the label: both are exploratory software. CropGuide AI is not a substitute for agricultural expertise; Rain2Risk is a screening score, not an official warning or forecast.*
+> *Honest limits, printed on the label: all three are exploratory software. CropGuide AI is not a substitute for agricultural expertise; Rain2Risk is a screening score, not an official warning or forecast.*
 
 <details>
 <summary><b>📂 More builds — click to open</b></summary>
@@ -111,42 +111,15 @@ Merged work in established projects — every entry links to the merged pull req
 - **[Wireshark](https://gitlab.com/wireshark/wireshark)** — one rename, zero lines of code changed: `tools/asn2deb` → `tools/asn2deb.py`, so the tool is importable and packaged the way the project expects. → [MR !28001](https://gitlab.com/wireshark/wireshark/-/merge_requests/28001) · closes [#20837](https://gitlab.com/wireshark/wireshark/-/issues/20837)
 - **[GitLab — gitlab-shell](https://gitlab.com/gitlab-org/gitlab-shell)** — taught gitlab-shell to include request context in its parsing-failure errors, so a failed SSH command explains itself. → [MR !1664](https://gitlab.com/gitlab-org/gitlab-shell/-/merge_requests/1664) · closes [#888](https://gitlab.com/gitlab-org/gitlab-shell/-/issues/888)
 
-*Currently open and under review — not merged yet: [pandas #72086](https://github.com/pandas-dev/pandas/pull/72086) · [curl](https://github.com/curl/curl/pull/23887) · [scikit-learn](https://github.com/scikit-learn/scikit-learn/pull/35365) · [xarray](https://github.com/pydata/xarray/pull/11866) · [NVIDIA](https://github.com/NVIDIA/structured-data-models-client/pull/91) · [lighteval](https://github.com/huggingface/lighteval/pull/1480) · [Blender](https://projects.blender.org/blender/blender/pulls/166458)*
+*Currently open and under review — not merged yet: [pandas #72086](https://github.com/pandas-dev/pandas/pull/72086) · [pandas #72286](https://github.com/pandas-dev/pandas/pull/72286) · [curl #23887](https://github.com/curl/curl/pull/23887) · [scikit-learn #35365](https://github.com/scikit-learn/scikit-learn/pull/35365) · [xarray #11866](https://github.com/pydata/xarray/pull/11866) · [NVIDIA #135](https://github.com/NVIDIA/structured-data-models-client/pull/135) · [lighteval #1480](https://github.com/huggingface/lighteval/pull/1480) · [Blender #166458](https://projects.blender.org/blender/blender/pulls/166458) · [gitlab-shell MR !1716](https://gitlab.com/gitlab-org/gitlab-shell/-/merge_requests/1716)*
 
 ---
 
-## 🏆 Competitions
+## 🏆 Competitions & submissions
 
-I compete on **[Zindi](https://zindi.world/users/koussayy)** as **koussayy** — ranked **#7,237 among 100,000+ AI builders** (best rank #7,208) · **49 points** · **56 submissions across 5 challenges** *(standings as shown on Zindi, 10 Nov 2026)*.
-
-### 🟢 Active
-
-- **[Financial Stress Prediction Challenge](https://zindi.world/competitions/financial-stress-prediction-challenge-2026-10-09)** (Beginner Track, October Edition) — predicting financial stress from survey data, scored on log loss + ROC-AUC. **Rank #56 of 196**, best public score **0.7360881**, 25 submissions. Closes 29 Nov 2026.
-
-### ✅ Completed
-
-- **[Bias Bounty: Mapping Equity Challenge](https://zindi.world/competitions/bias-bounty-mapping-equity-challenge)** (Humane Intelligence × Radiant Earth) — estimating Overture Maps coverage gaps across 9,794 US census tracts with a fully documented, reproducible, no-training methodology: a rule-based index, a wrong denominator found and fixed, then shrinkage toward regional means. **Final standing #132 of 505**, private score **0.085128854** (public 0.081706769), 31 submissions. Closed 1 Nov 2026; under code review, with rankings provisional until 22 Nov 2026.
-
-### 📅 Joined — upcoming
-
-- **[Green Rising Methane Innovation Challenge](https://zindi.world/competitions/green-rising-methane-innovation-challenge)** — launches 13 Nov 2026, closes 14 Feb 2027.
-- **[AMD Global Physical AI Behavioral Safety Challenge](https://zindi.world/competitions/amd-global-physical-ai-safety-challenge)** — active, closes 31 Jan 2027 (registered; no submissions yet).
-- **[AI Agents for RAN Challenge](https://zindi.world/competitions/ai-agents-for-ran-challenge)** by ITU — starts 27 Nov 2026, closes 5 Feb 2027.
-
-- 🏅 Zindi badges earned so far:
-
-<p>
-  <a href="https://zindi.world/users/koussayy"><img height="88" src="First%20Steps.png" alt="Zindi badge — First Steps (first submission)" /></a>
-  <a href="https://zindi.world/users/koussayy"><img height="88" src="Go-Getter.png" alt="Zindi badge — Go-Getter (profile completed)" /></a>
-  <a href="https://zindi.world/users/koussayy"><img height="88" src="Zindian.png" alt="Zindi badge — Zindian (verified profile)" /></a>
-</p>
-<p><sub>First Steps · Go-Getter · Zindian</sub></p>
-
-<p>
-  <a href="https://zindi.world/users/koussayy"><img src="https://img.shields.io/badge/Zindi-koussayy-0B2A6B?style=for-the-badge" alt="Zindi profile — koussayy" /></a>
-  <a href="https://zindi.world/competitions/financial-stress-prediction-challenge-2026-10-09"><img src="https://img.shields.io/badge/Financial_Stress-Rank_%2356-0369A1?style=for-the-badge" alt="Financial Stress — rank #56" /></a>
-  <img src="https://img.shields.io/badge/Best_public_score-0.7360881-0E7490?style=for-the-badge" alt="Best public score 0.7360881" />
-</p>
+- **TelcoRetrieve Challenge** (ITU/GSMA, on Zindi) — joined; no submissions yet. Closes 13 Jan 2027.
+- **World Series of Innovation** (EY Responsible AI) — CropGuide submitted; finalists announced 8 Feb 2027.
+- **Beamline for Schools (BL4S) 2027** — proposal submitted; results expected June 2027.
 
 ---
 
