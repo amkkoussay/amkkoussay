@@ -103,6 +103,10 @@ Merged contributions in established projects: **pandas, NVIDIA, Microsoft Azure 
 - AI in Government · Oxford Saïd.
 - Python Essentials 1 · Cisco.
 - Responsive Web Design · freeCodeCamp.
+- Front End Development Libraries · freeCodeCamp.
+- Fundamentals of Digital Marketing · Google Skillshop.
+- Introduction to IoT · Cisco.
+- Enterprise Design Thinking Practitioner · IBM SkillsBuild.
 
 <img src="assets/profile/heading-challenges.svg" width="100%" alt="🏁 Challenges & submissions" />
 
