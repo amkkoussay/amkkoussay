@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="228" viewBox="0 0 560 228" role="img">
+<title>MatchMoment — Responsible AI prototype</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12233b"/><stop offset="1" stop-color="#0e1b30"/></linearGradient></defs>
+<rect x="1" y="1" width="558" height="226" rx="13" fill="url(#g)" stroke="#263d5c" stroke-width="1.5"/>
+<path d="M28 22 H96" stroke="#c4b5fd" stroke-width="3" stroke-linecap="round"/>
+<text x="28" y="48" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10.5" font-weight="700" fill="#c4b5fd" letter-spacing="1.5">RESPONSIBLE AI PROTOTYPE</text>
+<text x="28" y="80" font-family="'Segoe UI',Inter,Roboto,Arial,sans-serif" font-size="26" font-weight="800" fill="#edf5ff">MatchMoment</text>
+<text x="28" y="104" font-family="'Segoe UI',Inter,Roboto,Arial,sans-serif" font-size="15" fill="#a8bad1">An animal-welfare hackathon prototype exploring adoption-risk ranking</text><text x="28" y="129" font-family="'Segoe UI',Inter,Roboto,Arial,sans-serif" font-size="15" fill="#a8bad1">and capped sponsor matching with transparent allocation logic.</text>
+<rect x="28" y="186" width="61" height="24" rx="12" fill="#122a43" stroke="#c4b5fd" stroke-opacity=".35"/><text x="59" y="202" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10" fill="#c4b5fd">Python</text><rect x="97.2" y="186" width="58" height="24" rx="12" fill="#122a43" stroke="#c4b5fd" stroke-opacity=".35"/><text x="126" y="202" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10" fill="#c4b5fd">CSV</text><rect x="163.2" y="186" width="97" height="24" rx="12" fill="#122a43" stroke="#c4b5fd" stroke-opacity=".35"/><text x="212" y="202" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10" fill="#c4b5fd">Prototyping</text>
+<text x="530" y="204" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10" fill="#a8bad1">04 / 04</text>
+</svg>

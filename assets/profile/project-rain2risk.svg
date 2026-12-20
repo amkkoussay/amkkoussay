@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="228" viewBox="0 0 560 228" role="img">
+<title>Rain2Risk — Geospatial climate-risk screening</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12233b"/><stop offset="1" stop-color="#0e1b30"/></linearGradient></defs>
+<rect x="1" y="1" width="558" height="226" rx="13" fill="url(#g)" stroke="#263d5c" stroke-width="1.5"/>
+<path d="M28 22 H96" stroke="#5eead4" stroke-width="3" stroke-linecap="round"/>
+<text x="28" y="48" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10.5" font-weight="700" fill="#5eead4" letter-spacing="1.5">GEOSPATIAL CLIMATE-RISK SCREENING</text>
+<text x="28" y="80" font-family="'Segoe UI',Inter,Roboto,Arial,sans-serif" font-size="26" font-weight="800" fill="#edf5ff">Rain2Risk</text>
+<text x="28" y="104" font-family="'Segoe UI',Inter,Roboto,Arial,sans-serif" font-size="15" fill="#a8bad1">Reads available rainfall, terrain and map layers into transparent</text><text x="28" y="129" font-family="'Segoe UI',Inter,Roboto,Arial,sans-serif" font-size="15" fill="#a8bad1">relative flood-risk screening. Missing layers stay unavailable, never guessed.</text>
+<rect x="28" y="186" width="61" height="24" rx="12" fill="#122a43" stroke="#5eead4" stroke-opacity=".35"/><text x="59" y="202" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10" fill="#5eead4">Python</text><rect x="97.2" y="186" width="68" height="24" rx="12" fill="#122a43" stroke="#5eead4" stroke-opacity=".35"/><text x="131" y="202" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10" fill="#5eead4">GeoJSON</text><rect x="173.60000000000002" y="186" width="58" height="24" rx="12" fill="#122a43" stroke="#5eead4" stroke-opacity=".35"/><text x="203" y="202" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10" fill="#5eead4">GIS</text>
+<text x="530" y="204" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10" fill="#a8bad1">02 / 04</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="188" viewBox="0 0 960 188" role="img">
+<title>Research — AI-based clinical decision-support robustness under unreliable patient data</title>
+<rect x="1" y="1" width="958" height="186" rx="14" fill="#0e1b30" stroke="#263d5c"/>
+<rect x="24" y="24" width="4" height="140" rx="2" fill="#fbbf24"/>
+<text x="46" y="36" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#fbbf24" letter-spacing="1.6">INDEPENDENT RESEARCH · ZENODO PREPRINT · 2026</text>
+<text x="46" y="72" font-family="'Segoe UI',Inter,Roboto,Arial,sans-serif" font-size="21" font-weight="750" fill="#edf5ff">AI-Based Clinical Decision-Support System Robustness</text>
+<text x="46" y="99" font-family="'Segoe UI',Inter,Roboto,Arial,sans-serif" font-size="21" font-weight="750" fill="#edf5ff">Under Unreliable Patient Data</text>
+<text x="46" y="130" font-family="'Segoe UI',Inter,Roboto,Arial,sans-serif" font-size="14" fill="#a8bad1">A narrative review on data quality, uncertainty and decision deferral, proposing CARE as a</text>
+<text x="46" y="151" font-family="'Segoe UI',Inter,Roboto,Arial,sans-serif" font-size="14" fill="#a8bad1">conceptual framework for organising robustness evidence.</text>
+<text x="920" y="36" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#7dd3fc">DOI 10.5281/zenodo.22883408</text>
+</svg>

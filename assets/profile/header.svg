@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img">
+<title>Koussay Mehdouani — Applied AI, Data Systems and Open Source</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#081426"/><stop offset=".58" stop-color="#102746"/><stop offset="1" stop-color="#092d3b"/></linearGradient>
+  <linearGradient id="name" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#edf5ff"/><stop offset=".66" stop-color="#7dd3fc"/><stop offset="1" stop-color="#5eead4"/></linearGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#7dd3fc" opacity=".13"/></pattern>
+  <clipPath id="clip"><rect width="1200" height="320" rx="18"/></clipPath>
+</defs>
+<rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="320" rx="18" fill="url(#dots)"/>
+<g clip-path="url(#clip)" fill="none" stroke="#7dd3fc" stroke-opacity=".13">
+  <path d="M690 340 C760 250 690 170 790 90 S1000 15 1240 95" stroke-width="2"/>
+  <path d="M700 360 C785 260 720 180 815 110 S1020 35 1240 120"/>
+  <path d="M720 370 C810 280 755 200 845 130 S1050 60 1240 145"/>
+  <path d="M750 380 C835 300 790 220 875 155 S1080 85 1240 170"/>
+  <path d="M810 335 L930 210 L1080 238 L1170 110" stroke-opacity=".24"/>
+  <path d="M930 210 L970 75 M1080 238 L1125 300" stroke-opacity=".24"/>
+</g>
+<g fill="#5eead4"><circle cx="930" cy="210" r="4"/><circle cx="1080" cy="238" r="4"/><circle cx="1170" cy="110" r="4"/></g>
+<rect x="48" y="38" width="10" height="10" rx="5" fill="#5eead4"/>
+<text x="70" y="48" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#a8bad1">TUNISIA · COMPUTER SCIENCE · OPEN SOURCE</text>
+<text x="48" y="132" font-family="'Segoe UI',Inter,Roboto,Arial,sans-serif" font-size="60" font-weight="850" letter-spacing="-1.4" fill="url(#name)">KOUSSAY MEHDOUANI</text>
+<rect x="50" y="153" width="180" height="4" rx="2" fill="#7dd3fc"/><rect x="238" y="153" width="62" height="4" rx="2" fill="#fbbf24"/>
+<text x="50" y="198" font-family="'Segoe UI',Inter,Roboto,Arial,sans-serif" font-size="24" font-weight="650" fill="#edf5ff">Applied AI · Data Systems · Practical Software</text>
+<text x="50" y="232" font-family="'Segoe UI',Inter,Roboto,Arial,sans-serif" font-size="17" fill="#a8bad1">Building tools for agriculture, health, climate risk and AI-agent infrastructure.</text>
+<rect x="50" y="263" width="210" height="30" rx="15" fill="#102b43" stroke="#7dd3fc" stroke-opacity=".45"/>
+<text x="155" y="283" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11.5" font-weight="700" fill="#7dd3fc" letter-spacing="1">HONESTY ENGINEERING</text>
+<text x="1150" y="290" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" fill="#a8bad1" letter-spacing="1.2">BUILD · TEST · EXPLAIN</text>
+<rect x="1" y="1" width="1198" height="318" rx="17" fill="none" stroke="#263d5c" stroke-width="2"/>
+</svg>

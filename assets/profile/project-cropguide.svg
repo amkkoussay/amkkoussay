@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="228" viewBox="0 0 560 228" role="img">
+<title>CropGuide AI — Responsible agricultural support</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12233b"/><stop offset="1" stop-color="#0e1b30"/></linearGradient></defs>
+<rect x="1" y="1" width="558" height="226" rx="13" fill="url(#g)" stroke="#263d5c" stroke-width="1.5"/>
+<path d="M28 22 H96" stroke="#fbbf24" stroke-width="3" stroke-linecap="round"/>
+<text x="28" y="48" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10.5" font-weight="700" fill="#fbbf24" letter-spacing="1.5">RESPONSIBLE AGRICULTURAL SUPPORT</text>
+<text x="28" y="80" font-family="'Segoe UI',Inter,Roboto,Arial,sans-serif" font-size="26" font-weight="800" fill="#edf5ff">CropGuide AI</text>
+<text x="28" y="104" font-family="'Segoe UI',Inter,Roboto,Arial,sans-serif" font-size="15" fill="#a8bad1">A plant-health field guide with source-backed records,</text><text x="28" y="129" font-family="'Segoe UI',Inter,Roboto,Arial,sans-serif" font-size="15" fill="#a8bad1">in Arabic, French and English. It supports checks, not final diagnosis.</text>
+<rect x="28" y="186" width="76" height="24" rx="12" fill="#122a43" stroke="#fbbf24" stroke-opacity=".35"/><text x="66" y="202" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10" fill="#fbbf24">AgriTech</text><rect x="111.6" y="186" width="58" height="24" rx="12" fill="#122a43" stroke="#fbbf24" stroke-opacity=".35"/><text x="141" y="202" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10" fill="#fbbf24">AI</text><rect x="177.6" y="186" width="104" height="24" rx="12" fill="#122a43" stroke="#fbbf24" stroke-opacity=".35"/><text x="230" y="202" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10" fill="#fbbf24">Data quality</text>
+<text x="530" y="204" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10" fill="#a8bad1">03 / 04</text>
+</svg>

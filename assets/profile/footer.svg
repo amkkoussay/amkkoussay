@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="84" viewBox="0 0 1200 84" role="img">
+<title>Thanks for visiting Koussay's GitHub profile</title>
+<defs><linearGradient id="f" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#081426"/><stop offset=".52" stop-color="#102746"/><stop offset="1" stop-color="#092d3b"/></linearGradient></defs>
+<rect width="1200" height="84" rx="12" fill="url(#f)" stroke="#263d5c"/>
+<text x="30" y="37" font-family="'Segoe UI',Inter,Roboto,Arial,sans-serif" font-size="18" font-weight="700" fill="#edf5ff">Thanks for stopping by.</text>
+<text x="30" y="61" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" fill="#a8bad1" letter-spacing="1.2">BUILD SOMETHING USEFUL. MAKE ITS LIMITS VISIBLE.</text>
+<text x="1170" y="49" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12" fill="#7dd3fc">KOUSSAY · 2026</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="272" viewBox="0 0 960 272" role="img">
+<title>About Koussay — Tunisian computer-science student</title>
+<rect x="1" y="1" width="958" height="270" rx="14" fill="#0e1b30" stroke="#263d5c" stroke-width="1.5"/>
+<path d="M18 34 V18 H34 M926 18 H942 V34 M18 238 V254 H34 M926 254 H942 V238" fill="none" stroke="#7dd3fc" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="32" y="43" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#5eead4" letter-spacing="2">01 / ABOUT</text>
+<text x="32" y="84" font-family="'Segoe UI',Inter,Roboto,Arial,sans-serif" font-size="23" font-weight="750" fill="#edf5ff">I build software that turns messy real-world data into useful tools.</text>
+<text x="32" y="116" font-family="'Segoe UI',Inter,Roboto,Arial,sans-serif" font-size="16" fill="#a8bad1">I'm a Tunisian computer-science student exploring applied AI, health informatics, agriculture,</text>
+<text x="32" y="141" font-family="'Segoe UI',Inter,Roboto,Arial,sans-serif" font-size="16" fill="#a8bad1">and geospatial systems. I care about reliable data flows, clear limitations and readable behavior.</text>
+<line x1="32" y1="165" x2="928" y2="165" stroke="#263d5c"/>
+<g><circle cx="41" cy="198" r="4" fill="#7dd3fc"/><text x="56" y="203" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#7dd3fc" letter-spacing="1">FOCUS</text><text x="56" y="228" font-family="'Segoe UI',Inter,Roboto,Arial,sans-serif" font-size="14" fill="#edf5ff">Applied AI · Data engineering · GeoAI</text></g>
+<g><circle cx="355" cy="198" r="4" fill="#5eead4"/><text x="370" y="203" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#5eead4" letter-spacing="1">PRINCIPLE</text><text x="370" y="228" font-family="'Segoe UI',Inter,Roboto,Arial,sans-serif" font-size="14" fill="#edf5ff">Don't guess when evidence is weak.</text></g>
+<g><circle cx="670" cy="198" r="4" fill="#fbbf24"/><text x="685" y="203" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#fbbf24" letter-spacing="1">ALSO</text><text x="685" y="228" font-family="'Segoe UI',Inter,Roboto,Arial,sans-serif" font-size="14" fill="#edf5ff">Open source · Research</text></g>
+</svg>
