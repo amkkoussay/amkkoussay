@@ -1,104 +1,178 @@
+<!-- Profile README for github.com/amkkoussay — Colorful & interactive edition -->
+
 <div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:050A1F,45:0B2A6B,75:0369A1,100:0E7490&amp;height=200&amp;section=header&amp;text=Koussay%20Mehdouani&amp;fontSize=52&amp;fontColor=ffffff&amp;animation=fadeIn&amp;desc=Programmer%20and%20poet%20%E2%80%94%20building%20careful%20software&amp;descAlignY=62&amp;descAlign=50" alt="Koussay Mehdouani — programmer and poet" />
 
-# Koussay Mehdouani
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;pause=900&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Applied+AI+for+real+problems;Honesty+engineering;Rain2Risk+%C2%B7+CropGuide+AI+%C2%B7+Clinical+AI+research" alt="Applied AI for real problems — honesty engineering" />
 
-### Programmer & poet from Tunisia — building applied AI that knows its limits
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=620&lines=Applied+AI+%2F+Data+exploration;Honesty+engineering;Small+systems%2C+clear+limits;Bac+2027%E2%80%932028+%C2%B7+Informatique" alt="Applied AI / Data exploration · Honesty engineering · Small systems, clear limits" />
-
-Informatique student · Bac cycle 2027–2028 · Tunisia
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-koussay--portfolio.vercel.app-0e3a5c?style=for-the-badge&logo=vercel&logoColor=38bdf8)](https://koussay-portfolio.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Koussay_Mehdouani-0e3a5c?style=for-the-badge&logo=linkedin&logoColor=38bdf8)](https://www.linkedin.com/in/koussay-mehdouani-45560a389/)
-[![GitLab](https://img.shields.io/badge/GitLab-Koussay--Mehdouani-0e3a5c?style=for-the-badge&logo=gitlab&logoColor=38bdf8)](https://gitlab.com/Koussay-Mehdouani)
-
+  <p>
+    <a href="https://koussay-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0B2A6B?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio" /></a>
+    <a href="https://www.linkedin.com/in/koussay-mehdouani-45560a389"><img src="https://img.shields.io/badge/LinkedIn-0B2A6B?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://doi.org/10.5281/zenodo.22883408"><img src="https://img.shields.io/badge/Zenodo-Paper-0B2A6B?style=for-the-badge&amp;logo=zenodo&amp;logoColor=white" alt="Zenodo paper" /></a>
+    <a href="mailto:koussaymehdouani@gmail.com"><img src="https://img.shields.io/badge/Gmail-0B2A6B?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Gmail" /></a>
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/Open_to-Training-0E7490?style=flat-square" alt="Open to training" />
+    <img src="https://img.shields.io/badge/Bac-2028-1D4ED8?style=flat-square" alt="Bac 2028" />
+    <img src="https://img.shields.io/badge/Focus-Applied_AI_%26_Data-0369A1?style=flat-square" alt="Focus: applied AI and data" />
+    <img src="https://img.shields.io/badge/Base-Tunisia-0F766E?style=flat-square" alt="Based in Tunisia" />
+  </p>
 </div>
 
 ---
 
-## 01 // About
+## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30" alt="Waving hand" /> Hi, I'm Koussay
 
-I'm a Tunisian high-school student in Sciences de l'Informatique, preparing for the bac (2027–2028), and exploring applied AI and data for real domains: health, agriculture, geospatial risk, climate and energy.
+<img align="right" width="170" src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Rotating_earth_%28large%29.gif" alt="Rotating Earth" />
 
-My guiding question, in research and in code: **what does a system owe the people who trust it, when its data cannot be trusted?** I call it honesty engineering — small systems, clear limits, readable behavior, and the courage to say *"I don't know."*
+I'm a Tunisian high-school student (Sciences de l'Informatique, bac 2028) building applied-AI and health tools that know their limits. I work on applied AI, health informatics, agriculture, and climate risk — small systems with clear limits and readable behavior.
 
-Outside code: poetry, and old quiet worlds — castles, libraries, sea and forest.
+> 🔬 **Honesty engineering** — *the boy who teaches machines to say: I don't know.* My research and my projects ask the same question: what does a system owe the people who trust it, when its data cannot be trusted?
 
-## 02 // Credentials & Experience
+<br clear="right" />
 
-| | |
+---
+
+## 🛠️ My toolbox
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,flask,react,vite,sqlite,git,github,vscode,html,css" alt="Python, JavaScript, Flask, React, Vite, SQLite, Git, GitHub, VS Code, HTML, CSS" />
+</p>
+
+<p align="center"><i>Python · JavaScript · Flask · React · Vite · SQLite · Git — small stack, shipped often.</i></p>
+
+---
+
+## 🚀 Featured projects
+
+### ⭐ Top 3 — the flagship builds
+
+<table align="center">
+<tr>
+<td align="center" width="33%">
+  <a href="https://github.com/amkkoussay/Mersad"><img src="https://raw.githubusercontent.com/amkkoussay/Mersad/main/assets/icon.svg" width="60" alt="MIRSAD icon" /></a>
+  <br /><b><a href="https://github.com/amkkoussay/Mersad">MIRSAD · مِرصاد</a></b>
+  <br /><sub>One shared memory for every AI assistant — facts, decisions with their reasons, and conflicts, served over MCP.</sub>
+  <br /><br /><a href="https://github.com/amkkoussay/Mersad"><img src="https://raw.githubusercontent.com/amkkoussay/Mersad/main/assets/demo.gif" width="100%" alt="MIRSAD demo — live MCP tool calls on fictional demo data" /></a>
+</td>
+<td align="center" width="33%">
+  <a href="https://github.com/amkkoussay/rain2risk"><img src="https://raw.githubusercontent.com/amkkoussay/rain2risk/main/frontend/assets/logo-mark.png" width="60" alt="Rain2Risk icon" /></a>
+  <br /><b><a href="https://github.com/amkkoussay/rain2risk">Rain2Risk</a></b>
+  <br /><sub>Transparent rainfall-risk screening for any point on Earth — a score that prints its own data limits. <a href="https://rain2risk.vercel.app/">Live demo</a>.</sub>
+  <br /><br /><a href="https://github.com/amkkoussay/rain2risk"><img src="https://raw.githubusercontent.com/amkkoussay/rain2risk/main/docs/demo.gif" width="100%" alt="Rain2Risk demo — a live screening recorded on the production site" /></a>
+</td>
+<td align="center" width="33%">
+  <a href="https://github.com/amkkoussay/cropguide-ai"><img src="https://raw.githubusercontent.com/amkkoussay/cropguide-ai/master/client/public/assets/cropguide-mark.svg" width="60" alt="CropGuide icon" /></a>
+  <br /><b><a href="https://github.com/amkkoussay/cropguide-ai">CropGuide AI</a></b>
+  <br /><sub>A plant-health field guide in Arabic, French and English — designed to say “I don't know” when the evidence is not enough.</sub>
+  <br /><br /><a href="https://github.com/amkkoussay/cropguide-ai"><img src="https://raw.githubusercontent.com/amkkoussay/cropguide-ai/master/client/public/assets/demo.gif" width="100%" alt="CropGuide demo — the app running, including the Arabic interface" /></a>
+</td>
+</tr>
+</table>
+
+- 🔭 **[MIRSAD — مِرصاد](https://github.com/amkkoussay/Mersad)** — one shared, living memory for every AI agent: bi-temporal facts, decisions stored with their reasons and evidence, and a cross-agent conflict queue only the owner resolves — served over MCP with a live graph view. Local-first; zero LLM in the write path.
+- 🌧️ **[Rain2Risk](https://github.com/amkkoussay/rain2risk)** — transparent relative flood-risk screening with documented data limits and tests. **Live:** [rain2risk.vercel.app](https://rain2risk.vercel.app)
+- 🌾 **[CropGuide AI](https://github.com/amkkoussay/cropguide-ai)** — agricultural decision support with explicit uncertainty, data audits, and tests.
+
+> *Honest limits, printed on the label: all three are exploratory software. CropGuide AI is not a substitute for agricultural expertise; Rain2Risk is a screening score, not an official warning or forecast.*
+
+<details>
+<summary><b>📂 More builds — click to open</b></summary>
+
+<br />
+
+| Project | What it is |
 |---|---|
-| **Research** | Narrative review on clinical decision-support robustness under unreliable patient data — preprint on Zenodo, [DOI 10.5281/zenodo.22883408](https://doi.org/10.5281/zenodo.22883408); submitted to *Applied Clinical Informatics* (under review) |
-| **Open source** | 7 merged contributions — pandas, Microsoft Azure docs (×2), Wireshark, GitLab gitlab-shell, hrn-evals, NVIDIA structured-data-models-client |
-| **Competitions** | TelcoRetrieve (Zindi) · World Series of Innovation — CropGuide submitted · Beamline for Schools 2027 — proposal submitted |
-| **Certificates** | CS50AI (Harvard) · Elements of AI (University of Helsinki, 2 ECTS) · AI in Healthcare Specialization (Stanford Online) · AI in Government (Oxford Saïd) |
+| [Bakery ERP Pro](https://github.com/amkkoussay/bakery-erp-pro) | Bakery management demo — stock, sales, production (a demo project, not production ERP) |
+| [AI Health Assistant](https://github.com/amkkoussay/ai-health-assistant) | Health-assistant prototype built on careful, limited claims |
+| [Clinique](https://github.com/amkkoussay/clinique) | Clinic management system |
+| [Finance Platform](https://github.com/amkkoussay/finance-platform) | Personal-finance tracking platform |
 
-## 03 // Featured Projects
+</details>
 
-### [MIRSAD · مِرصاد](https://github.com/amkkoussay/Mirsad)
-One shared, living memory for every AI agent: bi-temporal facts, decisions stored with their reasons and evidence, and a cross-agent conflict queue only the owner resolves — served over MCP. Hybrid keyword/structural recall, local-first, zero LLM in the write path. On PyPI as `mirsad-mcp` · Apache-2.0.
+---
 
-### Rain2Risk
-Transparent relative rainfall / flood-risk screening for any point on Earth — a score that prints its own data limits. A screening tool, not an official warning or forecast. [Live demo](https://rain2risk.vercel.app)
+## 📄 Research spotlight
 
-### CropGuide AI
-A plant-health field guide in Arabic, French and English, designed to say "I don't know" when the evidence is not enough. Exploratory software, not a substitute for agricultural expertise.
+**[AI-Based Clinical Decision-Support System Robustness Under Unreliable Patient Data](https://doi.org/10.5281/zenodo.22883408)** — a narrative review and thematic synthesis, published as a preprint on Zenodo in 2026. Fifteen studies, six robustness themes, one conclusion: a clinical AI that cannot say *"I don't know"* is not safe yet.
 
-## 04 // Tech Arsenal
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,ts,html,css,flask,react,vite,sqlite,git,github,gitlab" alt="Python, JavaScript, TypeScript, HTML, CSS, Flask, React, Vite, SQLite, Git, GitHub, GitLab" />
+<p>
+  <a href="https://doi.org/10.5281/zenodo.22883408"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22883408-0369A1?style=for-the-badge" alt="DOI 10.5281/zenodo.22883408" /></a>
 </p>
 
-**Languages:** Python · JavaScript · TypeScript · HTML · CSS
-**Stack:** Flask · React · Vite · SQLite
-**Tools:** Git · GitHub · GitLab · VS Code
-**Focus:** Applied AI/Data · MCP servers · Health informatics · GeoAI · Agritech
+---
 
-*Small stack, shipped often. Heavy frameworks only when justified.*
+## 🤝 Open Source Contributions
 
-## 05 // Telemetry & Activity
+Merged work in established projects — every entry links to the merged pull request.
+
+- **[pandas](https://github.com/pandas-dev/pandas)** — fixed a silent data bug: `pd.to_numeric(..., errors="coerce")` on Arrow-backed strings stored a plain float `NaN` instead of `pd.NA`, so the missing values escaped `isna()` — and next to an existing missing entry, a neighbouring value could be duplicated in their place. Root-caused inside `to_numeric`, fixed with regression tests, and merged into `main`; a whatsnew entry was added for **pandas 3.2.0** (release not yet published). → [PR #71991](https://github.com/pandas-dev/pandas/pull/71991) · closes [#67949](https://github.com/pandas-dev/pandas/issues/67949)
+- **[Microsoft Azure documentation](https://github.com/MicrosoftDocs/azure-docs)** — two merged fixes in Microsoft's official Azure docs: a duplicated word in the Azure Monitor metrics article ([PR #128901](https://github.com/MicrosoftDocs/azure-docs/pull/128901)) and in the Blob Storage CLI quickstart ([PR #128902](https://github.com/MicrosoftDocs/azure-docs/pull/128902)).
+- **[Wireshark](https://gitlab.com/wireshark/wireshark)** — one rename, zero lines of code changed: `tools/asn2deb` → `tools/asn2deb.py`, so the tool is importable and packaged the way the project expects. → [MR !28001](https://gitlab.com/wireshark/wireshark/-/merge_requests/28001) · closes [#20837](https://gitlab.com/wireshark/wireshark/-/issues/20837)
+- **[GitLab — gitlab-shell](https://gitlab.com/gitlab-org/gitlab-shell)** — taught gitlab-shell to include request context in its parsing-failure errors, so a failed SSH command explains itself. → [MR !1664](https://gitlab.com/gitlab-org/gitlab-shell/-/merge_requests/1664) · closes [#888](https://gitlab.com/gitlab-org/gitlab-shell/-/issues/888)
+
+- **[NVIDIA — structured-data-models-client](https://github.com/NVIDIA/structured-data-models-client)** — made Snowflake row sampling follow `random_seed`: the draw now orders rows by a hash of the key and the seed with a limit, so repeated predictions with the same seed draw the same rows. Merged 17 Dec 2026. → [PR #135](https://github.com/NVIDIA/structured-data-models-client/pull/135)
+- **[hrn-evals](https://github.com/cristiangirlea/hrn-evals)** — topic-check fix in an LLM evaluation harness. → [PR #136](https://github.com/cristiangirlea/hrn-evals/pull/136)
+
+*Currently open and under review — not merged yet: [pandas #72086](https://github.com/pandas-dev/pandas/pull/72086) · [pandas #72286](https://github.com/pandas-dev/pandas/pull/72286) · [curl #23887](https://github.com/curl/curl/pull/23887) · [scikit-learn #35365](https://github.com/scikit-learn/scikit-learn/pull/35365) · [xarray #11866](https://github.com/pydata/xarray/pull/11866) · [lighteval #1480](https://github.com/huggingface/lighteval/pull/1480) · [Blender #166458](https://projects.blender.org/blender/blender/pulls/166458) · [gitlab-shell MR !1716](https://gitlab.com/gitlab-org/gitlab-shell/-/merge_requests/1716)*
+
+---
+
+## 🏆 Competitions & submissions
+
+- **TelcoRetrieve Challenge** (ITU/GSMA, on Zindi) — joined; no submissions yet. Closes 13 Jan 2027.
+- **World Series of Innovation** (EY Responsible AI) — CropGuide submitted; finalists announced 8 Feb 2027.
+- **Beamline for Schools (BL4S) 2027** — proposal submitted; results expected June 2027.
+
+---
+
+## 📊 The numbers, live
 
 <p align="center">
-  <img src="assets/profile/stats.svg" width="880" alt="Public GitHub telemetry" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=amkkoussay&amp;theme=algolia" alt="GitHub stats" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=amkkoussay&amp;theme=algolia" alt="Top languages" />
 </p>
+
 <p align="center">
-  <img src="assets/profile/langs.svg" width="880" alt="Languages in public repositories" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=amkkoussay&amp;theme=tokyo-night&amp;hide_border=true" alt="Contribution streak" />
 </p>
+
 <p align="center">
-  <img src="assets/profile/heatmap.svg" width="880" alt="Contributions in the last year" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=amkkoussay&amp;theme=tokyo-night" alt="Profile details and contribution graph" />
 </p>
+
+<img width="100%" src="https://ghchart.rshah.org/38BDF8/amkkoussay" alt="Contribution chart" />
+
+---
+
+## 🎓 Certificates I'm proud of
+
+<details>
+<summary><b>🏅 Verified highlights — click to open</b></summary>
+
+<br />
+
+- **CS50AI — Introduction to AI with Python** · Harvard / CS50 — [verify](https://cs50.harvard.edu/certificates/6705d1c7-ac82-4ff6-9acb-69c41451c193)
+- **Elements of AI** · University of Helsinki / MinnaLearn (2 ECTS) — [verify](https://certificates.mooc.fi/validate/4xcr09f8z9d)
+
+</details>
+
+### Certificates
+
+- **AI in Healthcare Specialization** · Stanford Online (Coursera)
+- **AI in Government** · Oxford Saïd
+
+---
+
 <p align="center">
-  <img src="assets/profile/heatmap-3d.svg" width="880" alt="Contributions in the last year, in 3D" />
+  <img width="430" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer at work" />
 </p>
+
 <p align="center">
-  <img src="assets/profile/github-snake.svg" width="880" alt="Contribution snake animation" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=algolia" alt="A quote to build by" />
 </p>
-<p align="center">
-  <img src="https://media.giphy.com/media/hoIFd5c6YIAFv8yedH/giphy.gif" width="320" alt="Pixel-art Mario running" />
-</p>
-
-No inflated numbers — the contribution ledger, as it stands:
-
-| Merged contributions | Published honor lists | Accepted security reports | Repeat-contributor projects |
-|---:|---:|---:|---:|
-| **7** | **1** | **0** | **1** |
-
-Merged: [pandas #71991](https://github.com/pandas-dev/pandas/pull/71991) · [azure-docs #128901](https://github.com/MicrosoftDocs/azure-docs/pull/128901) · [azure-docs #128902](https://github.com/MicrosoftDocs/azure-docs/pull/128902) · [Wireshark MR !28001](https://gitlab.com/wireshark/wireshark/-/merge_requests/28001) · [gitlab-shell MR !1664](https://gitlab.com/gitlab-org/gitlab-shell/-/merge_requests/1664) · [hrn-evals #136](https://github.com/cristiangirlea/hrn-evals/pull/136) · [NVIDIA #135](https://github.com/NVIDIA/structured-data-models-client/pull/135)
-
-*Open and under review — not merged yet, so not counted: pandas, curl, scikit-learn, xarray, lighteval, Blender, gitlab-shell.*
-
-*Telemetry SVGs above are regenerated daily by [`scripts/update_stats.py`](scripts/update_stats.py) + [GitHub Actions](.github/workflows/update-profile.yml) from public GitHub data.*
-
-## 06 // Contact
-
-Open to honest conversations about applied AI, open source, and building small systems that tell the truth about their limits.
-
-[Portfolio](https://koussay-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/koussay-mehdouani-45560a389/) · [GitLab](https://gitlab.com/Koussay-Mehdouani) · [GitHub](https://github.com/amkkoussay)
 
 <div align="center">
-
-*Thanks for stopping by — the next build is already on the desk.*
-© 2026 Koussay Mehdouani
-
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:050A1F,45:0B2A6B,75:0369A1,100:0E7490&amp;height=110&amp;section=footer" alt="" />
+  <sub>Thanks for stopping by — the next build is already on the desk. · © 2026 Koussay Mehdouani</sub>
 </div>
