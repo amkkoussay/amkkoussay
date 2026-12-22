@@ -70,6 +70,8 @@ My guiding idea is **honesty engineering**: systems should expose uncertainty, e
 | [GitLab Shell](https://gitlab.com/gitlab-org/gitlab-shell) | [MR !1664](https://gitlab.com/gitlab-org/gitlab-shell/-/merge_requests/1664) — request context in parsing errors. |
 | [hrn-evals](https://github.com/cristiangirlea/hrn-evals) | [PR #136](https://github.com/cristiangirlea/hrn-evals/pull/136) — evaluation-harness fix. |
 
+**Bug report fixed upstream:** [shadcn/ui #2403](https://github.com/vercel-labs/ui/issues/2403) — Calendar/Date Picker showed a stray «日» suffix in every day cell under `zh-CN`; fixed by the maintainer in [PR #2421](https://github.com/vercel-labs/ui/pull/2421) and closed as completed. *(Report, not merged code.)*
+
 <details>
 <summary><b>Other pull requests and ongoing work</b></summary>
 
