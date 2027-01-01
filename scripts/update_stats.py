@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Dynamically updates stats.svg, langs.svg, heatmap.svg e heatmap-3d.svg.
+"""Dynamically updates stats.svg, langs.svg, heatmap.svg and heatmap-3d.svg.
 
 Uses GITHUB_TOKEN via GraphQL (public data only)
 with automatic fallback to public GitHub endpoints.
@@ -41,7 +41,7 @@ LEVEL_3D = [
     ("#38bdf8", "#0ea5e9", "#0284c7"),
     ("#e0f2fe", "#7dd3fc", "#38bdf8"),
 ]
-MONTHS_PT = ["", "jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"]
+MONTHS = ["", "jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"]
 
 
 def fmt_int(n: int) -> str:
@@ -258,7 +258,7 @@ def build_stats(total: int, active: int, repo_count: int, stars: int) -> str:
   <text x="{x + 18}" y="92" font-family="{MONO}" font-size="11.5" font-weight="700" fill="{col}" letter-spacing="1.2">{label}</text>
   <text x="{x + 18}" y="110" font-family="{SANS}" font-size="12" fill="{MUTED}">{sub}</text>""")
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 130" width="880" height="130" role="img">
-<title>Métricas de github.com/{html.escape(USERNAME)}</title>
+<title>Metrics for github.com/{html.escape(USERNAME)}</title>
   <defs><clipPath id="scClip"><rect width="880" height="130" rx="8"/></clipPath>
   <linearGradient id="scGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{CYAN}" stop-opacity="0"/><stop offset="1" stop-color="{CYAN}" stop-opacity=".08"/></linearGradient></defs>
   {''.join(items)}
@@ -288,15 +288,15 @@ def build_langs(langs: list[tuple[str, float, str]], source: str) -> str:
         )
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 124" width="880" height="124" role="img">
-<title>Linguagens mais usadas</title>
+<title>Most used languages</title>
 <defs>
   <clipPath id="barClip"><rect x="24" y="44" width="832" height="10" rx="5"/></clipPath>
   <clipPath id="scClip"><rect width="880" height="124" rx="8"/></clipPath>
   <linearGradient id="scGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{CYAN}" stop-opacity="0"/><stop offset="1" stop-color="{CYAN}" stop-opacity=".08"/></linearGradient>
 </defs>
 <rect x="1" y="1" width="878" height="122" rx="8" fill="{CARD}" stroke="{BORDER}" stroke-width="1.5"/>
-<text x="24" y="28" font-family="{MONO}" font-size="12" font-weight="700" fill="{CYAN}" letter-spacing="1.8">LINGUAGENS MAIS USADAS</text>
-<text x="856" y="28" font-family="{MONO}" font-size="11.5" fill="{MUTED}" text-anchor="end">atualização automática · {html.escape(source)}</text>
+<text x="24" y="28" font-family="{MONO}" font-size="12" font-weight="700" fill="{CYAN}" letter-spacing="1.8">MOST USED LANGUAGES</text>
+<text x="856" y="28" font-family="{MONO}" font-size="11.5" fill="{MUTED}" text-anchor="end">auto-updated · {html.escape(source)}</text>
 <g clip-path="url(#barClip)">{''.join(segs)}</g>
 {''.join(legend)}
 <g clip-path="url(#scClip)"><rect x="0" y="-50" width="880" height="50" fill="url(#scGrad)"><animateTransform attributeName="transform" type="translate" values="0 0;0 190" dur="7s" repeatCount="indefinite"/></rect></g>
@@ -317,19 +317,19 @@ def build_heatmap_2d(weeks: list[list[dict | None]], total: int) -> str:
             if m != last_month:
                 if wi < n_weeks - 1:
                     month_labels.append(
-                        f'<text x="{x:.1f}" y="58" font-family="{MONO}" font-size="11" fill="{MUTED}">{MONTHS_PT[m]}</text>'
+                        f'<text x="{x:.1f}" y="58" font-family="{MONO}" font-size="11" fill="{MUTED}">{MONTHS[m]}</text>'
                     )
                 last_month = m
 
     dlabels = [
         f'<text x="58" y="{oy + di * step + 9.5:.1f}" font-family="{MONO}" font-size="11" fill="{MUTED}" text-anchor="end">{lbl}</text>'
-        for di, lbl in [(1, "seg"), (3, "qua"), (5, "sex")]
+        for di, lbl in [(1, "Mon"), (3, "Wed"), (5, "Fri")]
     ]
     leg_x = 735
-    leg_svg = [f'<text x="{leg_x - 8}" y="218" font-family="{MONO}" font-size="10.5" fill="{MUTED}" text-anchor="end">menos</text>']
+    leg_svg = [f'<text x="{leg_x - 8}" y="218" font-family="{MONO}" font-size="10.5" fill="{MUTED}" text-anchor="end">less</text>']
     for i, col in enumerate(LEVEL_COLORS):
         leg_svg.append(f'<rect x="{leg_x + i * 15}" y="208" width="11" height="11" rx="2.5" fill="{col}"/>')
-    leg_svg.append(f'<text x="{leg_x + 5 * 15 + 4}" y="218" font-family="{MONO}" font-size="10.5" fill="{MUTED}">mais</text>')
+    leg_svg.append(f'<text x="{leg_x + 5 * 15 + 4}" y="218" font-family="{MONO}" font-size="10.5" fill="{MUTED}">more</text>')
 
     snake_path = os.path.join(OUT_DIR, "github-snake.svg")
     snake_style = ""
@@ -342,7 +342,7 @@ def build_heatmap_2d(weeks: list[list[dict | None]], total: int) -> str:
         if m_st:
             snake_style = m_st.group(0)
             inner = inner.replace(snake_style, "", 1)
-        # Platane/snk viewBox é "-16 -32 880 192"; translate(68, 72) scale(0.898) alinha perfeitamente ao card
+        # Platane/snk viewBox is "-16 -32 880 192"; translate(68, 72) scale(0.898) aligns it to the card
         grid_content = f'<g transform="translate(68, 72) scale(0.898)">{inner}</g>'
     else:
         cells_svg = []
@@ -422,7 +422,7 @@ def build_heatmap_3d(weeks: list[list[dict | None]], total: int, active: int, st
                 if wi < len(weeks) - 1:
                     mx, my = iso(wi, 7.6, 0.0)
                     month_labels.append(
-                        f'<text x="{mx:.1f}" y="{my:.1f}" font-family="{MONO}" font-size="10.5" fill="{MUTED}" text-anchor="middle">{MONTHS_PT[m]}</text>'
+                        f'<text x="{mx:.1f}" y="{my:.1f}" font-family="{MONO}" font-size="10.5" fill="{MUTED}" text-anchor="middle">{MONTHS[m]}</text>'
                     )
                 last_month = m
 
@@ -453,17 +453,17 @@ def build_heatmap_3d(weeks: list[list[dict | None]], total: int, active: int, st
                 prisms.append(f'<polygon points="{top_pts}" fill="{top_c}"/>')
 
     dlabels = []
-    for di, lbl in [(1, "seg"), (3, "qua"), (5, "sex")]:
+    for di, lbl in [(1, "Mon"), (3, "Wed"), (5, "Fri")]:
         lx, ly = iso(-1.4, di + 0.5, 0.0)
         dlabels.append(
             f'<text x="{lx:.1f}" y="{ly:.1f}" font-family="{MONO}" font-size="10.5" fill="{MUTED}" text-anchor="end">{lbl}</text>'
         )
 
-    avg_str = f"{avg:.1f}".replace(".", ",")
+    avg_str = f"{avg:.1f}"
     leg_x = 760
     leg_3d = [
-        f'<text x="{leg_x - 8}" y="78" font-family="{MONO}" font-size="10.5" fill="{MUTED}" text-anchor="end">menos</text>',
-        f'<text x="856" y="78" font-family="{MONO}" font-size="10.5" fill="{MUTED}" text-anchor="end">mais</text>',
+        f'<text x="{leg_x - 8}" y="78" font-family="{MONO}" font-size="10.5" fill="{MUTED}" text-anchor="end">less</text>',
+        f'<text x="856" y="78" font-family="{MONO}" font-size="10.5" fill="{MUTED}" text-anchor="end">more</text>',
         f'<text x="856" y="96" font-family="{MONO}" font-size="10" fill="{MUTED}" text-anchor="end">height = contributions that day</text>',
     ]
     for i, col in enumerate(LEVEL_COLORS):
@@ -471,7 +471,7 @@ def build_heatmap_3d(weeks: list[list[dict | None]], total: int, active: int, st
         leg_3d.append(f'<rect x="{leg_x + i * 13}" y="{80 - bh}" width="9" height="{bh}" rx="1.5" fill="{col}"/>')
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 390" width="880" height="390" role="img">
-<title>Contribuições no último ano em 3D: {fmt_int(total)}</title>
+<title>Contributions in the last year in 3D: {fmt_int(total)}</title>
 <defs>
   <clipPath id="scClip"><rect width="880" height="390" rx="8"/></clipPath>
   <linearGradient id="scGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{CYAN}" stop-opacity="0"/><stop offset="1" stop-color="{CYAN}" stop-opacity=".08"/></linearGradient>
@@ -486,11 +486,11 @@ def build_heatmap_3d(weeks: list[list[dict | None]], total: int, active: int, st
 
 <rect x="150" y="50" width="22" height="3" rx="1.5" fill="{GREEN}"/>
 <text x="150" y="78" font-family="{SANS}" font-size="22" font-weight="800" fill="{TEXT}">{streak} days</text>
-<text x="150" y="96" font-family="{SANS}" font-size="11.5" fill="{MUTED}">maior sequência</text>
+<text x="150" y="96" font-family="{SANS}" font-size="11.5" fill="{MUTED}">longest streak</text>
 
 <rect x="292" y="50" width="22" height="3" rx="1.5" fill="{AMBER}"/>
 <text x="292" y="78" font-family="{SANS}" font-size="22" font-weight="800" fill="{TEXT}">{avg_str}</text>
-<text x="292" y="96" font-family="{SANS}" font-size="11.5" fill="{MUTED}">média por dia ativo</text>
+<text x="292" y="96" font-family="{SANS}" font-size="11.5" fill="{MUTED}">avg per active day</text>
 
 {''.join(leg_3d)}
 {''.join(dlabels)}
